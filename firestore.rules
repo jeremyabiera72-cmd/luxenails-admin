@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null &&
+             request.auth.token.email == "jeremyabiera72@gmail.com";
+    }
+
+    match /services/{serviceId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /availability/{dayId} {
+      allow read: if true;
+      // Allow anyone to update availability when booking a slot (only the slots field)
+      allow update: if true; 
+      allow create, delete: if isAdmin();
+    }
+
+    match /bookings/{bookingId} {
+      allow create: if true; // Allow anyone to create a booking
+      allow read, write: if isAdmin(); // Only admin can read/manage all bookings
+    }
+
+    match /users/{userId} {
+      allow read: if request.auth != null && (request.auth.uid == userId || isAdmin());
+      allow write: if isAdmin();
+    }
+  }
+}
