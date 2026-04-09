@@ -10,7 +10,7 @@ export default defineConfig(({ mode }) => {
     plugins: [react(), tailwindcss()],
 
     // 🔥 REQUIRED for GitHub Pages
-    base: "/luxenails-studio/",
+    base: "/luxenails-admin/",
 
     define: {
       'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY),
