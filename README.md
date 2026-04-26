@@ -1,20 +1,32 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+🌸 About the Project
 
-# Run and deploy your AI Studio app
+LuxeNails is a stylish online booking platform designed for nail salons to manage appointments beautifully and efficiently.
 
-This contains everything you need to run your app locally.
+This website helps customers:
 
-View your app in AI Studio: https://ai.studio/apps/18b96ca6-804a-4426-b3d8-97354b67f4f0
+💅 Book nail appointments online
+📅 Choose preferred date and time
+👩‍🎨 Select nail artists
+✨ Browse nail services and prices
+📍 Find salon location easily
+📱 Access smoothly on mobile and desktop
 
-## Run Locally
+Perfect for salon businesses, beauty portfolios, and frontend development projects.
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+✨ Features
+Elegant and luxury UI design
+Online appointment booking system
+Login / Register functionality
+Service selection section
+Nail artist profiles
+Customer reviews/testimonials
+Contact and location section
+Smooth animations and hover effects
+Responsive design for all devices
+🛠️ Built With
+HTML5
+CSS3
+JavaScript
+React.js
+Tailwind CSS
+Firebase (for booking system & database)
